@@ -10,7 +10,7 @@ Lido em 13/12/2026. [Página do artigo](https://doi.org/10.1038/nature05670)
 
 - **Bases de dados** (*datasets*) — Foram estudadas duas redes sociais, uma de coautoria científica e outra de ligações telefônicas. Os vértices representam pessoas e as arestas representam as interações entre elas. A primeira foi analisada mensalmente e a segunda em períodos de duas semanas.
 
-- **Diferenças entre as redes** — A rede de coautoria apresenta grupos mais densos e com maior sobreposição, pois um artigo conecta todos os seus coautores entre si. Já uma ligação telefônica conecta duas pessoas por vez (Figs. 1a–b).
+- **Diferenças entre as redes** — A rede de coautoria apresenta grupos mais densos e com maior sobreposição, pois um artigo conecta todos os seus coautores entre si. Já uma ligação telefônica conecta duas pessoas por vez.
 
 ## Como identificaram e acompanharam os grupos
 
@@ -20,21 +20,21 @@ Lido em 13/12/2026. [Página do artigo](https://doi.org/10.1038/nature05670)
 
 - **Parâmetros do CPM** — A identificação das comunidades depende do tamanho das cliques consideradas (k) e, em redes ponderadas, do peso mínimo das arestas.
 
-- **Comunidades sobrepostas** (*overlapping communities*) — Um mesmo vértice pode pertencer a mais de uma comunidade simultaneamente. Por exemplo, um pesquisador pode participar de dois grupos de pesquisa diferentes. Nas Figuras 1a–b, os vértices vermelhos pertencem a mais de uma comunidade, enquanto os pretos não pertencem a nenhuma.
+- **Comunidades sobrepostas** (*overlapping communities*) — Um mesmo vértice pode pertencer a mais de uma comunidade simultaneamente. Por exemplo, um pesquisador pode participar de dois grupos de pesquisa diferentes. Em uma das figuras do artigo, os vértices vermelhos pertencem a mais de uma comunidade, enquanto os pretos não pertencem a nenhuma.
 
 - **Comunidades não sobrepostas** (*non-overlapping communities*) — Cada vértice pertence a apenas uma comunidade por vez. É o caso dos algoritmos Louvain e Leiden em suas versões tradicionais. Mesmo que um vértice tenha conexões fortes com dois grupos, ele será atribuído a apenas um deles.
 
-- **Correspondência entre períodos** (*matching*) — Os autores reuniram as arestas de dois períodos consecutivos e identificaram novamente as comunidades nessa rede unida. Cada comunidade dos períodos originais fica contida em uma comunidade da rede unida. Quando havia várias correspondências possíveis, deram preferência aos grupos com maior proporção de integrantes em comum (Fig. 1f).
+- **Correspondência entre períodos** (*matching*) — Os autores reuniram as arestas de dois períodos consecutivos e identificaram novamente as comunidades nessa rede unida. Cada comunidade dos períodos originais fica contida em uma comunidade da rede unida. Quando havia várias correspondências possíveis, deram preferência aos grupos com maior proporção de integrantes em comum.
 
-- **Evolução das comunidades** (*community evolution*) — Uma comunidade pode nascer (*birth*), crescer (*growth*), diminuir (*contraction*), se fundir com outra (*merging*), se dividir (*splitting*) ou desaparecer (*death*) (Fig. 1e).
+- **Evolução das comunidades** (*community evolution*) — Uma comunidade pode nascer (*birth*), crescer (*growth*), diminuir (*contraction*), se fundir com outra (*merging*), se dividir (*splitting*) ou desaparecer (*death*).
 
 ## Como mediram as mudanças
 
-- **Autocorrelação** (*auto-correlation*) — Mede a semelhança entre a composição de uma mesma comunidade em dois momentos diferentes (Eq. 1).
+- **Autocorrelação** (*auto-correlation*) — Mede a semelhança entre a composição de uma mesma comunidade em dois momentos diferentes.
 
-- **Índice de Jaccard** (*Jaccard index*) — A fórmula da Equação 1 corresponde a esse índice. Divide-se o número de integrantes em comum pelo total de integrantes distintos nos dois períodos. Se um grupo passa de {Ana, Bia, Caio} para {Ana, Bia, Davi}, o resultado é 2/4 = 0,5. Quanto mais próximo de 1, maior a semelhança entre os grupos.
+- **Índice de Jaccard** (*Jaccard index*) — A fórmula usada na autocorrelação corresponde a esse índice. Divide-se o número de integrantes em comum pelo total de integrantes distintos nos dois períodos. Se um grupo passa de {Ana, Bia, Caio} para {Ana, Bia, Davi}, o resultado é 2/4 = 0,5. Quanto mais próximo de 1, maior a semelhança entre os grupos.
 
-- **Estacionariedade** (*stationarity*) — É a média dessas semelhanças entre períodos consecutivos durante a existência da comunidade. Quanto maior a estacionariedade, mais estável é a composição do grupo (Eq. 2).
+- **Estacionariedade** (*stationarity*) — É a média dessas semelhanças entre períodos consecutivos durante a existência da comunidade. Quanto maior a estacionariedade, mais estável é a composição do grupo.
 
 - **Idade** (*age*) — Tempo transcorrido desde o nascimento da comunidade até o momento analisado.
 
@@ -42,19 +42,19 @@ Lido em 13/12/2026. [Página do artigo](https://doi.org/10.1038/nature05670)
 
 ## O que encontraram
 
-- **Tamanho e idade** — As comunidades maiores eram, em média, mais antigas (Fig. 2a).
+- **Tamanho e idade** — As comunidades maiores eram, em média, mais antigas.
 
-- **Velocidade de mudança** — Nas duas redes estudadas, os grupos maiores apresentaram uma renovação de integrantes mais rápida que os menores (Fig. 2b).
+- **Velocidade de mudança** — Nas duas redes estudadas, os grupos maiores apresentaram uma renovação de integrantes mais rápida que os menores.
 
-- **Tamanho e duração** — Os grupos pequenos duraram mais, em média, quando mantiveram os mesmos integrantes. Nos grupos grandes, a maior duração esteve associada à renovação dos membros (Figs. 2c–d e 3).
+- **Tamanho e duração** — Os grupos pequenos duraram mais, em média, quando mantiveram os mesmos integrantes. Nos grupos grandes, a maior duração esteve associada à renovação dos membros.
 
-- **Relações externas** (*outside commitments*) — Quanto maior a proporção do peso das conexões de uma pessoa com indivíduos de fora da sua comunidade, maior a probabilidade de ela deixar o grupo no período seguinte. Uma relação semelhante foi observada entre as conexões externas de uma comunidade e sua probabilidade de dissolução (Fig. 4).
+- **Relações externas** (*outside commitments*) — Quanto maior a proporção do peso das conexões de uma pessoa com indivíduos de fora da sua comunidade, maior a probabilidade de ela deixar o grupo no período seguinte. Uma relação semelhante foi observada entre as conexões externas de uma comunidade e sua probabilidade de dissolução.
 
-- **Colaboração externa** — Na rede de coautoria, as comunidades com níveis intermediários de colaboração externa apresentaram maior duração média. Isso indica que manter relações com outros grupos também pode estar associado à continuidade de uma comunidade (Fig. 4b).
+- **Colaboração externa** — Na rede de coautoria, as comunidades com níveis intermediários de colaboração externa apresentaram maior duração média. Isso indica que manter relações com outros grupos também pode estar associado à continuidade de uma comunidade.
 
 - **Continuidade de uma comunidade** — Um grupo pode continuar existindo mesmo que todos os seus integrantes originais sejam substituídos ao longo do tempo. Os autores utilizam como exemplo escolas e empresas.
 
-## Minha IC
+## Relação com a pesquisa
 
 ### Apontamentos após a leitura
 
@@ -80,7 +80,7 @@ Lido em 13/12/2026. [Página do artigo](https://doi.org/10.1038/nature05670)
 
 - **Métricas de comparação** — A utilização de ARI e AMI para comparar as partições da rede pode ocultar mudanças em comunidades menores? A autocorrelação e a estacionariedade poderiam complementar essa análise?
 
-- **Diferenças entre as bases** — Os padrões de evolução encontrados pelos autores também serão observados nas bases de diferentes domínios previstas na IC?
+- **Diferenças entre as bases** — Os padrões de evolução encontrados pelos autores também serão observados nas bases de diferentes domínios previstas na minha pesquisa?
 
 - **Detecção de anomalias** — Como distinguir uma reorganização natural das comunidades de uma mudança estrutural potencialmente anômala?
 

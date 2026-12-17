@@ -8,19 +8,19 @@ Lido em 15/12/2026. [Página do artigo](https://doi.org/10.1145/3172867)
 
 - **Objetivo** — Organizar os métodos de detecção de comunidades em redes dinâmicas e ajudar o pesquisador a escolher uma abordagem adequada ao seu problema.
 
-- **Tipo de trabalho** (*survey*) — Trata-se de uma revisão da literatura. Os autores classificam os métodos em três classes principais, considerando a maneira como utilizam as informações temporais da rede (Fig. 4).
+- **Tipo de trabalho** (*survey*) — Trata-se de uma revisão da literatura. Os autores classificam os métodos em três classes principais, considerando a maneira como utilizam as informações temporais da rede.
 
 - **Definição de comunidade** — Não existe uma definição única de comunidade nem um algoritmo adequado para todos os problemas. Uma mesma rede pode ser dividida de diferentes maneiras, e cada divisão pode revelar informações relevantes.
 
 - **Detecção de comunidades dinâmicas** (*Dynamic Community Discovery*, DCD) — Consiste em identificar as comunidades de uma rede e acompanhar suas transformações ao longo do tempo.
 
-- **Bases de dados** (*datasets*) — Os autores apresentam bases utilizadas em outros trabalhos, classificadas em redes de colaboração, sociais, de comunicação e tecnológicas (Tabelas 1–4). Entre elas está a rede de e-mails da Enron, também prevista na minha IC.
+- **Bases de dados** (*datasets*) — Os autores apresentam bases utilizadas em outros trabalhos, classificadas em redes de colaboração, sociais, de comunicação e tecnológicas. Entre elas está a rede de e-mails da Enron, também prevista na minha pesquisa.
 
 ## Como a rede é representada ao longo do tempo
 
 - **Snapshots** (*snapshot networks*) — A rede é representada por uma sequência de grafos, cada um referente a um instante ou período. Essa representação permite utilizar algoritmos desenvolvidos para redes estáticas.
 
-- **Redes temporais** (*temporal networks*) — Os vértices e as arestas possuem informações sobre os momentos em que aparecem e desaparecem. Essa representação permite preservar informações temporais que poderiam ser perdidas ao agrupar os dados em períodos (Fig. 1).
+- **Redes temporais** (*temporal networks*) — Os vértices e as arestas possuem informações sobre os momentos em que aparecem e desaparecem. Essa representação permite preservar informações temporais que poderiam ser perdidas ao agrupar os dados em períodos.
 
 - **Redes de relações** (*relation networks*) — Representam relações que permanecem durante determinado tempo, como uma amizade entre duas pessoas.
 
@@ -46,9 +46,9 @@ Lido em 15/12/2026. [Página do artigo](https://doi.org/10.1145/3172867)
 
 - **Comunidade dinâmica** (*dynamic community*) — É formada pelos vértices de um grupo e pelos períodos em que cada um participou dele. Um integrante pode entrar, sair e posteriormente retornar à mesma comunidade.
 
-- **Eventos** (*community events*) — Além dos seis eventos apresentados por [Palla et al. (2007)](palla_2007_quantifying_social_group_evolution.md), os autores apresentam outras duas possibilidades. Uma comunidade pode permanecer sem alterações (*continue*) ou <mark>desaparecer temporariamente e retornar com os mesmos integrantes</mark> (*resurgence*) (Fig. 2).
+- **Eventos** (*community events*) — Além dos seis eventos apresentados por [Palla et al. (2007)](palla_2007_quantifying_social_group_evolution.md), os autores apresentam outras duas possibilidades. Uma comunidade pode permanecer sem alterações (*continue*) ou <mark>desaparecer temporariamente e retornar com os mesmos integrantes</mark> (*resurgence*).
 
-- **Ciclo de vida** (*community life cycle*) — Representa o histórico das transformações de uma comunidade, incluindo seu nascimento, crescimento, fusões, divisões e desaparecimento (Fig. 3).
+- **Ciclo de vida** (*community life cycle*) — Representa o histórico das transformações de uma comunidade, incluindo seu nascimento, crescimento, fusões, divisões e desaparecimento.
 
 - **Identidade da comunidade** — <mark>Determinar se uma comunidade continua sendo a mesma após mudanças em seus integrantes depende dos critérios adotados.</mark> Os autores utilizam o paradoxo do navio de Teseu para ilustrar essa questão. Em uma fusão, por exemplo, é possível considerar que um dos grupos permaneceu ou que ambos deram origem a uma nova comunidade.
 
@@ -58,7 +58,7 @@ Lido em 15/12/2026. [Página do artigo](https://doi.org/10.1145/3172867)
 
 - **Instabilidade** (*instability*) — <mark>Um algoritmo pode identificar comunidades diferentes após uma pequena alteração na rede ou até mesmo quando executado novamente sobre a mesma rede, caso envolva aleatoriedade.</mark>
 
-- **Exemplo do Louvain** — Em um experimento de Aynaud e Guillaume (2010), citado pelos autores, <mark>a remoção de um único vértice de uma rede com aproximadamente 9 mil vértices resultou em cerca de 2 mil mudanças de comunidade no Louvain. Mesmo assim, a NMI apresentou um valor próximo de 0,9</mark> (Seção 3.2).
+- **Exemplo do Louvain** — Em um experimento de Aynaud e Guillaume (2010), citado pelos autores, <mark>a remoção de um único vértice de uma rede com aproximadamente 9 mil vértices resultou em cerca de 2 mil mudanças de comunidade no Louvain. Mesmo assim, a NMI apresentou um valor próximo de 0,9</mark>.
 
 - **Suavização temporal** (*temporal smoothing*) — Conjunto de estratégias que procuram reduzir a instabilidade dos resultados e tornar a evolução das comunidades mais coerente ao longo do tempo. Os autores apresentam quatro estratégias principais.
 
@@ -74,11 +74,11 @@ Lido em 15/12/2026. [Página do artigo](https://doi.org/10.1145/3172867)
 
 ## Classificação dos métodos de detecção de comunidades
 
-Os autores dividem os métodos em três classes principais, de acordo com a forma como consideram a evolução temporal da rede (Fig. 4).
+Os autores dividem os métodos em três classes principais, de acordo com a forma como consideram a evolução temporal da rede.
 
 ### Instant Optimal
 
-- **Funcionamento** — <mark>As comunidades são identificadas de forma independente em cada snapshot. Posteriormente, os grupos podem ser relacionados entre os diferentes períodos</mark> (Fig. 5).
+- **Funcionamento** — <mark>As comunidades são identificadas de forma independente em cada snapshot. Posteriormente, os grupos podem ser relacionados entre os diferentes períodos</mark>.
 
 - **Vantagem** — Permite utilizar praticamente qualquer algoritmo de detecção de comunidades desenvolvido para redes estáticas.
 
@@ -96,17 +96,17 @@ Os autores dividem os métodos em três classes principais, de acordo com a form
 
 ### Temporal Trade-off
 
-- **Funcionamento** — As comunidades são identificadas considerando a estrutura atual da rede e informações dos períodos anteriores (Fig. 6).
+- **Funcionamento** — As comunidades são identificadas considerando a estrutura atual da rede e informações dos períodos anteriores.
 
 - **Vantagem** — Pode reduzir a instabilidade entre períodos e permitir o acompanhamento contínuo da rede.
 
 - **Limitação** — A influência dos resultados anteriores pode fazer com que as comunidades se afastem gradualmente da estrutura que seria identificada considerando apenas a rede atual. Os autores chamam esse problema de efeito avalanche (*avalanche effect*).
 
-- **Exemplo** — <mark>Inicializar o Louvain com as comunidades identificadas no snapshot anterior</mark> (Seção 4.2.1).
+- **Exemplo** — <mark>Inicializar o Louvain com as comunidades identificadas no snapshot anterior</mark>.
 
 ### Cross-Time
 
-- **Funcionamento** — As comunidades são identificadas considerando todos os períodos da rede em um único processo (Fig. 7).
+- **Funcionamento** — As comunidades são identificadas considerando todos os períodos da rede em um único processo.
 
 - **Vantagem** — Favorece a coerência das comunidades ao longo do tempo e <mark>apresenta potencial para identificar mudanças graduais e anomalias locais.</mark>
 
@@ -120,13 +120,13 @@ Os autores dividem os métodos em três classes principais, de acordo com a form
 
 - **Comunidades de referência** (*ground truth*) — Comunidades cuja composição é previamente conhecida ou definida como referência. Permitem avaliar o quanto os resultados de um algoritmo se aproximam dos grupos esperados.
 
-- **NMI** (*Normalized Mutual Information*) — Mede a semelhança entre duas partições da rede, assumindo valores entre 0 e 1. Quanto mais próximo de 1, maior a semelhança entre as partições (Eq. 2).
+- **NMI** (*Normalized Mutual Information*) — Mede a semelhança entre duas partições da rede, assumindo valores entre 0 e 1. Quanto mais próximo de 1, maior a semelhança entre as partições.
 
 - **Precisão** (*precision*) — Indica qual proporção dos integrantes encontrados pelo algoritmo pertence à comunidade de referência.
 
 - **Revocação** (*recall*) — Indica qual proporção dos integrantes da comunidade de referência foi recuperada pelo algoritmo.
 
-- **F1-community** — Combina precisão e revocação para avaliar a correspondência entre as comunidades identificadas e as comunidades de referência. Permite observar o desempenho do algoritmo em cada grupo individualmente (Fig. 8).
+- **F1-community** — Combina precisão e revocação para avaliar a correspondência entre as comunidades identificadas e as comunidades de referência. Permite observar o desempenho do algoritmo em cada grupo individualmente.
 
 - **Modularidade** (*modularity*) — Avalia se existem mais conexões dentro das comunidades do que seria esperado em uma rede de referência. <mark>Utilizar apenas essa métrica para comparar algoritmos pode favorecer aqueles desenvolvidos para maximizá-la.</mark>
 
@@ -134,7 +134,7 @@ Os autores dividem os métodos em três classes principais, de acordo com a form
 
 - **Condutância** (*conductance*) — Mede o quanto uma comunidade está conectada ao restante da rede em relação ao volume de conexões dos grupos considerados. Valores menores geralmente indicam comunidades mais separadas do restante da rede.
 
-- **Redes sintéticas** (*synthetic networks*) — Redes geradas artificialmente para testar algoritmos em condições controladas. Os modelos GN e LFR foram originalmente desenvolvidos para redes estáticas. Já o <mark>RDyn permite gerar redes dinâmicas com comunidades conhecidas que evoluem ao longo do tempo</mark> (Seção 5.1).
+- **Redes sintéticas** (*synthetic networks*) — Redes geradas artificialmente para testar algoritmos em condições controladas. Os modelos GN e LFR foram originalmente desenvolvidos para redes estáticas. Já o <mark>RDyn permite gerar redes dinâmicas com comunidades conhecidas que evoluem ao longo do tempo</mark>.
 
 ## Visualização das comunidades
 
@@ -142,7 +142,7 @@ Os autores dividem os métodos em três classes principais, de acordo com a form
 
 - **Visualização estática** (*static visualization*) — Representa diferentes momentos da evolução da rede em uma única imagem, facilitando a comparação entre períodos.
 
-- **Diagrama aluvial** (*alluvial diagram*) — Representa a evolução das comunidades por meio de faixas que mostram a movimentação dos integrantes entre os grupos. A largura das faixas representa a quantidade de vértices, facilitando a visualização de fusões e divisões (Fig. 11).
+- **Diagrama aluvial** (*alluvial diagram*) — Representa a evolução das comunidades por meio de faixas que mostram a movimentação dos integrantes entre os grupos. A largura das faixas representa a quantidade de vértices, facilitando a visualização de fusões e divisões.
 
 ## O que os autores concluíram
 
@@ -154,7 +154,7 @@ Os autores dividem os métodos em três classes principais, de acordo com a form
 
 - **Dificuldade de avaliação** — Até a publicação do artigo, ainda não havia um benchmark amplamente aceito para redes dinâmicas equivalente ao LFR das redes estáticas, nem uma comparação sistemática entre os diferentes métodos.
 
-## Minha IC
+## Relação com a pesquisa
 
 ### Apontamentos após a leitura
 
