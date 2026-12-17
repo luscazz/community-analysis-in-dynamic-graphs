@@ -179,3 +179,35 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+# Os arquivos da pesquisa ficam só no meu computador, menos os liberados abaixo.
+*
+!/.gitattributes
+!/.gitignore
+!/README.md
+
+# Sobem as oito pastas principais.
+!/01_documentos/
+!/01_documentos/.gitkeep
+!/02_relatorios_semanais/
+!/02_relatorios_semanais/.gitkeep
+!/03_reunioes/
+!/03_reunioes/.gitkeep
+!/04_revisao_bibliografica/
+!/04_revisao_bibliografica/.gitkeep
+!/05_dados/
+!/05_dados/.gitkeep
+!/06_codigo/
+!/06_codigo/.gitkeep
+!/07_experimentos/
+!/07_experimentos/.gitkeep
+!/08_escrita/
+!/08_escrita/.gitkeep
+
+# Sobem também as fontes dos dados e os notebooks prontos.
+!/05_dados/FONTES.md
+!/06_codigo/notebooks/
+!/06_codigo/notebooks/reddit/
+!/06_codigo/notebooks/reddit/01_recorrencia_reddit.ipynb
+!/06_codigo/notebooks/enron/
+!/06_codigo/notebooks/enron/01_recorrencia_enron.ipynb
