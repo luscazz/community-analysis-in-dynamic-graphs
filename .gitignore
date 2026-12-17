@@ -204,7 +204,10 @@ cython_debug/
 !/08_escrita/
 !/08_escrita/.gitkeep
 
-# Sobem também as fontes dos dados e os notebooks prontos.
+# Sobem também a reunião, os fichamentos, as fontes dos dados e os notebooks prontos.
+!/03_reunioes/2026-12-10_reuniao.md
+!/04_revisao_bibliografica/palla_2007_quantifying_social_group_evolution.md
+!/04_revisao_bibliografica/Rossetti_Cazabet_2018_Community_Discovery_in_Dynamic_Networks_A_Survey.md
 !/05_dados/FONTES.md
 !/06_codigo/notebooks/
 !/06_codigo/notebooks/reddit/
